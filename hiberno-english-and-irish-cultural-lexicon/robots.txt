@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mark-thedev-ire.github.io/hiberno-english-and-irish-cultural-lexicon/sitemap.xml
